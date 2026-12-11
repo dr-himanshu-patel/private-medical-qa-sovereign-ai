@@ -1,0 +1,27 @@
+{
+  "train_examples": 720,
+  "test_examples": 180,
+  "parameters": 384,
+  "fp32": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "latency_ms_per_question": 0.049,
+    "avg_confidence_when_correct": 0.996,
+    "avg_confidence_when_wrong": 0.0,
+    "size_kb": 1.5
+  },
+  "int8_quantized": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "latency_ms_per_question": 0.045,
+    "avg_confidence_when_correct": 0.996,
+    "avg_confidence_when_wrong": 0.0,
+    "size_kb": 0.4
+  },
+  "cost_crossover": {
+    "api_price_per_request_usd": 0.002,
+    "self_host_fixed_monthly_usd": 180.0,
+    "crossover_requests_per_month": 90000,
+    "note": "Above crossover volume self-hosting is cheaper on cost alone; below it, privacy/compliance must justify the fixed cost."
+  }
+}
